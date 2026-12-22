@@ -33,8 +33,8 @@ export const projects = [
     {
         title: "Vehicle Stop AR",
         description: "Neuro-symbolic AI · HoloLens 2 · YOLO · ASP · UX Design",
-        image: "/images/project-6.jpg",
-        href: "/projects/project-one"
+        image: "/images/project-6.png",
+        href: "/projects/project-six"
     },
 
 ];
