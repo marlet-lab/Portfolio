@@ -20,7 +20,7 @@ export const experiences = [
         tags: ["Communication", "Marketing", "Teamwork"],
     },
     {
-        number: "02",
+        number: "03",
         title: "Event Coordinator",
         company: "DataTjej",
         period: "2024 - 2025",
@@ -30,7 +30,7 @@ export const experiences = [
         tags: ["Event Planning", "Leadership", "Teamwork"],
     },
     {
-        number: "03",
+        number: "04",
         title: "Head of Social Committee",
         company: "IndivId",
         period: "2024 - 2025",
@@ -40,7 +40,7 @@ export const experiences = [
         tags: ["Leadership", "Event Planning", "Teamwork"],
     },
     {
-        number: "04",
+        number: "05",
         title: "Custom Relation Manager",
         company: "Idag & Inatt",
         period: "2024 - 2025",
