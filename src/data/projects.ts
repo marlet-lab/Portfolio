@@ -7,6 +7,12 @@ export const projects = [
 
     },
     {
+        title: "HERO Imaging",
+        description: "UX Research · Prototyping · Usability Testing · Figma",
+        image: "/images/project-3.png",
+        href: "/projects/project-three"
+    },
+    {
         title: "PlateLoop",
         description: " API ·  Firebase · TypeScript · Expo · React Native · Figma" ,
         image: "/images/project-2.png",
@@ -24,13 +30,5 @@ export const projects = [
         image: "/images/project-1.jpg",
         href: "/projects/project-one"
     },
- 
-    {
-        title: "HERO Imaging",
-        description: "UX Research · Prototyping · Usability Testing · Figma",
-        image: "/images/project-3.png",
-        href: "/projects/project-three"
-    },
-
 
 ];
