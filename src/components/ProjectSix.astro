@@ -6,16 +6,19 @@
         <header class="project-hero">
 
             <div class="project-label">
-                PROJECT 05 · Portfolio/Product Design · Development
+                PROJECT 06 
             </div>
 
-            <h1>Portfolio 2026</h1>
+            <h1>Vehicle Stop AR, Police Enforcement</h1>
 
-            <p class="project-intro">
-
-       
-            </p>
-
+                <p class="project-intro">
+                    An AI assistant for police training that helps officers keep track of
+                    who is in a stopped vehicle. A HoloLens 2 camera detects occupants,
+                    and a rule-based reasoner turns uncertain detections into clear,
+                    explainable seat states. The system never guesses: what it has not
+                    seen, it says it has not seen.
+                </p>
+    
 
             <!-- PROJECT INFO -->
             <div class="proj-info">
@@ -23,15 +26,15 @@
                 <div class="project-info-item">
                     <h2>Role</h2>
                     <p>
+                        Knowledge Engineer<br>
                         UX/UI Designer<br>
-                        Frontend Developer<br>
                     </p>
                 </div>
 
                 <div class="project-info-item">
                     <h2>Tools & Methods</h2>
                     <p>
-                        Figma · Astro · HTML · CSS · JavaScript 
+                        HoloLens 2 · YOLO26 · Python · Clingo (ASP) · Protégé (OWL) · Streamlit
                     </p>
                 </div>
 
@@ -55,6 +58,22 @@
             <div class="section-content">
                 <h2>BACKGROUND</h2>
 
+                <p>
+                    The project was carried out in collaboration with the Swedish Police
+                    Authority as part of a course on trustworthy AI at Umeå University.
+                    During a vehicle stop, the officer in the passenger seat, the co-driver,
+                    has to observe how many people are in the car and where they are
+                    seated, and pass this on to the driver. Tinted windows, poor light and
+                    hidden seats make this difficult, and a missed person is a safety risk.
+                </p>
+
+                <p>
+                    Earlier research showed that officers want support, not instructions:
+                    no distractions in critical moments, and always the final say. Our
+                    challenge was therefore not only to detect people, but to design an AI
+                    that is honest about its uncertainty and easy to question.
+                </p>
+
          
             
 
@@ -69,6 +88,32 @@
             <div class="section-content">
 
                 <h2>STRUCTURE</h2>
+
+                <p>
+                    The system is a neuro-symbolic pipeline in five steps:
+                </p>
+
+                <p>
+                    <strong>Sense</strong> – the co-driver's HoloLens 2 streams camera
+                    images of the vehicle.<br>
+                    <strong>Detect</strong> – a YOLO26 model finds the people in each image
+                    and gives each a confidence score.<br>
+                    <strong>Ground</strong> – each detection is mapped to a seat and labelled
+                    certain or possible.<br>
+                    <strong>Reason</strong> – rules in Answer Set Programming, built on an
+                    OWL ontology of the vehicle, decide the state of every seat:
+                    occupied, uncertain, empty or not observed.<br>
+                    <strong>Show</strong> – a dashboard presents the seats, the number of
+                    occupants as a range, and why each conclusion was made.
+                </p>
+
+                <p>
+                    The key design principle was <em>not seen is not empty</em>. Instead of
+                    one exact but possibly wrong number, the dashboard shows a range such
+                    as "1–4 persons", marks unobserved seats clearly, and lets the officer
+                    open an explanation for every seat. The co-driver can confirm or
+                    correct the system at any time.
+                </p>
 
           
 
